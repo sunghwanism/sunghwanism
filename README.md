@@ -1,25 +1,22 @@
 
-# 🧠 Sunghwan Moon
-**Research Intern in Queen's University - Vector institute affiliated Lab** (Advisor: Prof. Anna Panchenko)</br>
-M.S. in Software Convergence, Kyung Hee University, South Korea
-
-📍 Kingston, Canada </br>
-📧 sunghwan.moon.ai@gmail.com</br>
-🛄 [Linkedin](https://www.linkedin.com/in/sunghwanmoon)
-<!-- 🎓 Ph.D. Applicant for Fall 2027</br> -->
-<!-- 📧 sunghwan.moon.ai@queensu.ca (Academic)</br> -->
-
 <h3 align="left">📊 GitHub Contribution Chart</h3>
 
 <p align="center">
   <img src="https://ghchart.rshah.org/sunghwanism" alt="sunghwanism's GitHub chart" width="800"/>
 </p>
 
+# 🧠 Sunghwan Moon - M.S
+**Research Intern in Queen's University** - Vector institute affiliated Lab (Advisor: Anna Panchenko)</br>
+📍 Kingston, Canada </br>
+📧 sunghwan.moon.ai@gmail.com</br>
+🛄 [Linkedin](https://www.linkedin.com/in/sunghwanmoon)
+<!-- 🎓 Ph.D. Applicant for Fall 2027</br> -->
+<!-- 📧 sunghwan.moon.ai@queensu.ca (Academic)</br> -->
 
 ## 🎓 Education
 
 **Kyung Hee University**, Seoul, South Korea  (GPA: 3.95 / 4.0)  
-  M.Eng. in Software Convergence</br>
+  M.S. in Software Convergence</br>
   Advisor: Prof. Won Hee Lee </br>
   *Mar. 2022 – Feb. 2025*
 
@@ -30,7 +27,8 @@ M.S. in Software Convergence, Kyung Hee University, South Korea
 
 
 **Kyung Hee University**, Seoul, South Korea (GPA: 3.65 / 4.0)  
-  B.Eng. in Software Convergence
+  B.S. in Software Convergence</br>
+  B.S. in International Business</br>
   *Mar. 2015 – Feb. 2022*
 
 
@@ -55,8 +53,10 @@ Bridging basic research and clinical application using generative models and rel
 ## 🧪 Selected Projects
 
 ### 🧬 Impact of Cancer Mutations on Chromatin Interactions via Histones (Present)
-- Exploring Oncogenic Mechanisms through Integrated Computational Analysis in residue-level
-- Network Analysis for identifying important node and important mutation path
+- Developing a GNN-based representation learning framework for residue interaction networks to
+identify oncogenic cancer drivers through classification and clustering as downstream tasks
+- Conducting comprehensive biological network analysis utilizing graph theory to find cancer hotspots
+and quantify the propagation of mutation effects within chromatin structures
 
 ### 🧠 *Future Brain MRI Generation* (Present)  
 - Developed a diffusion-based generative model to simulate future brain MRIs  
